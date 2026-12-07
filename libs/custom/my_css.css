@@ -274,3 +274,40 @@ h4 {
     .popover-item:first-child .popover-link:hover:after {
       border-bottom-color: #33C3F0; }
   }
+
+/* Vision statement above the research highlights. */
+.research-vision {
+  margin: 8px 0 28px;
+  padding: 22px 26px 24px;
+  background: #F5F7FB;
+  border: 1px solid #E2E7EF;
+  border-left: 4px solid #526D91;
+  border-radius: 0 10px 10px 0;
+}
+.research-vision-label {
+  display: block;
+  margin-bottom: 10px;
+  color: #526D91;
+  font-size: 1.1rem;
+  font-weight: 600;
+  letter-spacing: .16rem;
+  text-transform: uppercase;
+}
+.research-vision .research-vision-lead {
+  margin: 0 0 10px;
+  color: #283548;
+  font-size: 2.1rem;
+  line-height: 1.45;
+}
+.research-vision-lead b { font-weight: 600; }
+.research-vision .research-vision-detail {
+  margin: 0;
+  color: #536176;
+  font-size: 1.5rem;
+  line-height: 1.65;
+  max-width: 78ch;
+}
+@media (max-width: 600px) {
+  .research-vision { padding: 18px; margin-bottom: 22px; }
+  .research-vision .research-vision-lead { font-size: 1.85rem; }
+}

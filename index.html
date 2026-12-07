@@ -139,8 +139,7 @@
     I am an Assistant Professor in the Computer Science Department of UT Dallas and lead the <b>Computer Vision and Multimodal Computing (CVMC) Lab</b>.   Before coming to UTD, I finished my PhD at University of Rochester, advised by <a href="https://www.cs.rochester.edu/u/cxu22/" target="_blank">Chenliang Xu</a>, my master degree at Tsinghua University working with <a href="http://www.fiesta.tsinghua.edu.cn/pi/2/10" target="_blank">Wenming Yang</a>, and B.E degree at Xidian University.
     I was a visiting student at SIAT advised by <a href="https://scholar.google.com/citations?user=gFtI-8QAAAAJ&hl=en" target="_blank">Yu Qiao</a>. I did internships at Adobe Research with <a href="https://dingzeyu.li/" target="_blank">Dingzeyu Li</a> and Meta with <a href="https://alexanderrichard.github.io/" target="_blank">Alexander Richard</a>.
   
- I am interested in solving core <b>computer vision</b>, <b>computer audition</b>, and <b>machine learning</b> problems and applying the developed learning approaches to broad AI applications, such
- as multisensory perception, computational photography, AR/VR, accessibility, and healthcare. My work has been recognized with awards including the AAAI New Faculty Highlights, Cisco Faculty Research Award, and Amazon Research Award.
+ I am interested in fundamental problems in <b>computer vision</b>, <b>computer audition</b>, and <b>multimodal machine learning</b>. My research spans multimodal understanding and generation, social and physical intelligence, and applications in computational photography, AR/VR, accessibility, and healthcare. My work has been recognized with awards including the AAAI New Faculty Highlights, Cisco Faculty Research Award, Amazon Research Award, UTD ECS Faculty Teaching Award, and multiple best paper awards.
 </p>
 
 <!-- <p align="justify">
@@ -176,21 +175,20 @@
 <div class="docs-section">
 <div class="docs-section">
   <h4>Research Highlights</h4>
-    <ul class="list_no_dot">
-<b>Audio-Visual Scene Understanding</b>:  To achieve truly intelligent systems, we must move beyond scene understanding that relies solely on individual senses like sight or sound. Our research pioneers a multimodal approach, integrating computer vision and audition to unlock the rich information available through combined audio-visual perception. We tackle fundamental challenges in this emerging field, developing unified, explainable, and robust multimodal models for video understanding.<br>
+  <aside class="research-vision" aria-labelledby="research-vision-label">
+    <span class="research-vision-label" id="research-vision-label">Research Goals</span>
+    <p class="research-vision-lead">We aim to build AI that <b>sees, hears, and understands the world</b> to support people in everyday life.</p>
+    <p class="research-vision-detail">Our research connects vision, sound, and language to advance multimodal perception, generation, and reasoning about the physical and social world.</p>
+  </aside>
+<b>Audio-Visual Scene Understanding and Generation</b>: We connect vision, sound, and language to understand scenes and create multimodal content. Our work introduced the tasks of audio-visual event localization and audio-visual video parsing, and extends to sound source localization and separation and audio-visual question answering. On the generation side, we develop neural fields for audio-visual scene synthesis, joint audio-video generation, spatial audio synthesis, and video- and text-guided audio generation.<br>
 <br>
-<b>Audio-Visual Scene Generation</b>: We're pushing beyond scene perception to content creation, developing audio-visual intelligent systems that can generate realistic sounds and videos from diverse multimodal inputs. Our work includes joint audio-visual generation, spatial audio generation, and video and text guided audio generation models.<br>    
+<b>Multimodal Social AI</b>: We develop AI models that understand people and their interactions through visual, auditory, and language cues. Our research spans gaze and attention estimation, speaker and addressee recognition, and reasoning about conversational roles and evolving social interactions in egocentric and everyday videos.<br>
 <br>
-<b>AI for Accessibility and Healthcare</b>: We develop computer vision and AI models to empower individuals with disabilities and improve healthcare. Our work spans: (a) Assistive Technologies: Creating systems to aid those with autism, blind or low vision, and hearing impairments. (b) Medical Imaging: Developing AI to enhance medical images for improved diagnosis and treatment.<br>  
+<b>Multimodal Physical AI</b>: We investigate how AI can learn the physical relationships among objects, actions, and sounds through multisensory observations. Our research focuses on physical commonsense and causal reasoning: understanding how changes to a scene affect motion, contact, and sound. We develop benchmarks and models to evaluate and improve physical consistency in audio-visual predictions and edits.<br>
 <br>
-<b>Image and Video Processing</b>: I enjoy building computer vision algorithms to improve image and video quality in both automated and creative ways. My research involves developing a range of image and video restoration models capable of generating photorealistic outputs. This work has also been applied to medical imaging, including MRI data. <br>
-
-
-
-
-
-
-
+<b>AI for Accessibility and Healthcare</b>: We collaborate with researchers in accessibility, human–computer interaction, and clinical disciplines to develop AI grounded in people’s needs. Our work includes assistive technologies for blind and low-vision people, sign language generation, and tools for studying social attention and interaction in autistic children. In medical imaging, we develop methods to improve image resolution and quality.<br>
+<br>
+<b>Image and Video Processing</b>: We develop computer vision methods to recover visual detail and improve image and video quality. Our research spans super-resolution, image and video restoration, and generative priors for recovering high-quality outputs from degraded observations, with applications in computational photography and medical imaging, including MRI.<br>
 
 <!-- 
   <p align="justify">
@@ -510,8 +508,7 @@
     <li><div  class="button" data-ref="#papers-arxiv" font-size: 10px style="width:90px;padding:0 0;">Preprint</div></li>
     <li><div class="button" data-ref="#papers-audiovisual" font-size: 10px  style="width:120px;padding:0 0;">Vision+Sound</div></li>
     <li><div class="button" data-ref="#papers-accessibility" font-size: 10px  style="width:120px;padding:0 0;">Accessibility</div></li>
-    <li><div class="button" data-ref="#papers-videorestoration" font-size: 10px  style="width:160px;padding:0 0;">Video Restoration</div></li>
-    <li><div class="button" data-ref="#papers-imagerestoration" font-size: 10px  style="width:160px;padding:0 0;">Image Restoration</div></li>
+    <li><div class="button" data-ref="#papers-restoration" style="padding:0 14px;">Image &amp; Video Restoration</div></li>
   </ul>
 
   <!-- <div class="tab-content">
@@ -12315,294 +12312,7 @@
 
 
 
-    <div class="tab-pane" id="papers-videorestoration">
-      
-      
-      <div >
-        
-        <div class="figure">
-          <img style="float:left;margin-bottom:20px;margin-right:30px;vertical-align:middle;" class="hidden-xs hidden-sm hidden-md" src="/assets/publications/2023_egovsr/teaser.png" width="220" height="110" /> 
-        </div>
-        
-      <div class="paper">
-        <p class="title"><b>EgoVSR: Towards High-Quality Egocentric Video Super-Resolution</b></p>
-        <p>Yichen Chi, Junhao Gu, Jiamiao Zhang, Wenming Yang, <b>Yapeng Tian</b></p>
-        <p><i>TCSVT'24: IEEE Transactions on Circuits and Systems for Video Technology. </i></p>
-         
-         <div class="paper-buttons">
-          
-            <a class="button" href="https://arxiv.org/pdf/2305.14708.pdf" target="_blank">Paper</a>
-          
-
-          
-
-          
-
-          
-
-          
-
-          
-
-          
-         </div>
-
-
-      </div>
-        </div>
-      
-      <div >
-        
-        <div class="figure">
-          <img style="float:left;margin-bottom:20px;margin-right:30px;vertical-align:middle;" class="hidden-xs hidden-sm hidden-md" src="/assets/publications/2024_STADNET/teaser.png" width="220" height="110" /> 
-        </div>
-        
-      <div class="paper">
-        <p class="title"><b>STADNet: Spatial-Temporal Attention-Guided Dual-Path Network for cardiac cine MRI super-resolution</b></p>
-        <p>Jun Lyu, Shuo Wang, <b>Yapeng Tian</b>, Jing Zou, Shunjie Dong, Chengyan Wang, Angelica I Aviles-Rivero, Jing Qin</p>
-        <p><i>MIA'24: Medical Image Analysis</i></p>
-         
-         <div class="paper-buttons">
-          
-            <a class="button" href="https://www.sciencedirect.com/science/article/abs/pii/S1361841524000677" target="_blank">Paper</a>
-          
-
-          
-
-          
-
-          
-
-          
-
-          
-
-          
-         </div>
-
-
-      </div>
-        </div>
-      
-      <div >
-        
-        <div class="figure">
-          <img style="float:left;margin-bottom:20px;margin-right:30px;vertical-align:middle;" class="hidden-xs hidden-sm hidden-md" src="/assets/publications/2023_ssl/teaser.png" width="220" height="110" /> 
-        </div>
-        
-      <div class="paper">
-        <p class="title"><b>Structured Sparsity Learning for Efficient Video Super-Resolution</b></p>
-        <p>Bin Xia, Jingwen He, Yulun Zhang, Yitong Wang, <b>Yapeng Tian</b>, Wenming Yang, Luc Van Gool</p>
-        <p><i>CVPR'23: IEEE/CVF Conference on Computer Vision and Pattern Recognition.</i></p>
-         
-         <div class="paper-buttons">
-          
-            <a class="button" href="https://arxiv.org/abs/2206.07687" target="_blank">Paper</a>
-          
-
-          
-
-          
-
-          
-
-          
-            <a class="button" href="https://github.com/Zj-BinXia/SSL" target="_blank">Code</a>
-          
-
-          
-
-          
-         </div>
-
-
-      </div>
-        </div>
-      
-      <div >
-        
-        <div class="figure">
-          <img style="float:left;margin-bottom:20px;margin-right:30px;vertical-align:middle;" class="hidden-xs hidden-sm hidden-md" src="/assets/publications/2023_dan/teaser.png" width="220" height="110" /> 
-        </div>
-        
-      <div class="paper">
-        <p class="title"><b>Stdan: deformable attention network for space-time video super-resolution</b></p>
-        <p>Hai Wang, Xiaoyu Xiang, <b>Yapeng Tian</b>, Wenming Yang, Qingmin Liao</p>
-        <p><i>TNNLS'23: IEEE Transactions on Neural Networks and Learning Systems.</i></p>
-         
-         <div class="paper-buttons">
-          
-            <a class="button" href="https://ieeexplore.ieee.org/abstract/document/10045744" target="_blank">Paper</a>
-          
-
-          
-
-          
-
-          
-
-          
-            <a class="button" href="https://github.com/littlewhitesea/STDAN" target="_blank">Code</a>
-          
-
-          
-
-          
-         </div>
-
-
-      </div>
-        </div>
-      
-      <div >
-        
-        <div class="figure">
-          <img style="float:left;margin-bottom:20px;margin-right:30px;vertical-align:middle;" class="hidden-xs hidden-sm hidden-md" src="/assets/publications/2022_std/teaser.png" width="220" height="110" /> 
-        </div>
-        
-      <div class="paper">
-        <p class="title"><b>Learning Spatio-Temporal Downsampling for Effective Video Upscaling</b></p>
-        <p>Xiaoyu Xiang, <b>Yapeng Tian</b>, Vijay Rengarajan, Lucas Young, Bo Zhu, Rakesh Ranjan</p>
-        <p><i>ECCV'22: European Conference on Computer Vision. </i></p>
-         
-         <div class="paper-buttons">
-          
-            <a class="button" href="https://www.ecva.net/papers/eccv_2022/papers_ECCV/papers/136780159.pdf" target="_blank">Paper</a>
-          
-
-          
-
-          
-
-          
-
-          
-
-          
-
-          
-         </div>
-
-
-      </div>
-        </div>
-      
-      <div >
-        
-        <div class="figure">
-          <img style="float:left;margin-bottom:20px;margin-right:30px;vertical-align:middle;" class="hidden-xs hidden-sm hidden-md" src="/assets/publications/2021_matting/teaser.png" width="220" height="110" /> 
-        </div>
-        
-      <div class="paper">
-        <p class="title"><b>Video Matting via Consistency-Regularized Graph Neural Networks</b></p>
-        <p>Tiantian Wang, Sifei Liu, <b>Yapeng Tian</b>, Kai Li, and Ming-Hsuan Yang</p>
-        <p><i>ICCV'21: IEEE/CVF International Conference on Computer Vision. </i></p>
-         
-         <div class="paper-buttons">
-          
-            <a class="button" href="https://faculty.ucmerced.edu/mhyang/papers/iccv2021_video_matting.pdf" target="_blank">Paper</a>
-          
-
-          
-
-          
-
-          
-
-          
-            <a class="button" href="https://github.com/TiantianWang/VideoMatting-CRGNN" target="_blank">Code</a>
-          
-
-          
-
-          
-         </div>
-
-
-      </div>
-        </div>
-      
-      <div >
-        
-        <div class="figure">
-          <img style="float:left;margin-bottom:20px;margin-right:30px;vertical-align:middle;" class="hidden-xs hidden-sm hidden-md" src="/assets/publications/2020_zsm/teaser.png" width="220" height="110" /> 
-        </div>
-        
-      <div class="paper">
-        <p class="title"><b>Zooming Slow-Mo: Fast and Accurate One-Stage Space-Time Video Super-Resolution</b></p>
-        <p>Xiaoyu Xiang<sup>‡</sup>, <b>Yapeng Tian<sup>‡</sup></b>, Yulun Zhang, Yun Fu, Jan Allebach, and Chenliang Xu</p>
-        <p><i>CVPR'20: IEEE/CVF Conference on Computer Vision and Pattern Recognition.</i></p>
-         
-         <div class="paper-buttons">
-          
-            <a class="button" href="https://arxiv.org/pdf/2002.11616.pdf" target="_blank">Paper</a>
-          
-
-          
-
-          
-
-          
-            <a class="button" href="https://www.youtube.com/watch?v=8mgD8JxBOus" target="_blank">Video</a>
-          
-
-          
-            <a class="button" href="https://github.com/Mukosame/Zooming-Slow-Mo-CVPR-2020" target="_blank">Code</a>
-          
-
-          
-
-          
-         </div>
-
-
-      </div>
-        </div>
-      
-      <div >
-        
-        <div class="figure">
-          <img style="float:left;margin-bottom:20px;margin-right:30px;vertical-align:middle;" class="hidden-xs hidden-sm hidden-md" src="/assets/publications/2020_tdan/teaser.png" width="220" height="110" /> 
-        </div>
-        
-      <div class="paper">
-        <p class="title"><b>TDAN: Temporally Deformable Alignment Network for Video Super-Resolution</b></p>
-        <p><b>Yapeng Tian</b>, Yulun Zhang, Yun Fu, and Chenliang Xu</p>
-        <p><i>CVPR'20: IEEE/CVF Conference on Computer Vision and Pattern Recognition.</i></p>
-        
-        <p style="color:red">This is the first work that uses deformable alignment to address video restoration.</p>
-       
-         <div class="paper-buttons">
-          
-            <a class="button" href="https://openaccess.thecvf.com/content_CVPR_2020/papers/Tian_TDAN_Temporally-Deformable_Alignment_Network_for_Video_Super-Resolution_CVPR_2020_paper.pdf" target="_blank">Paper</a>
-          
-
-          
-
-          
-
-          
-            <a class="button" href="https://www.youtube.com/watch?v=eZExENE50I0" target="_blank">Video</a>
-          
-
-          
-            <a class="button" href="https://github.com/YapengTian/TDAN-VSR-CVPR-2020" target="_blank">Code</a>
-          
-
-          
-
-          
-         </div>
-
-
-      </div>
-        </div>
-      
-    </div>
-
-
-
-    <div class="tab-pane" id="papers-imagerestoration">
+    <div class="tab-pane" id="papers-restoration">
       
       
       <div >
@@ -12662,6 +12372,72 @@
 
           
             <a class="button" href="https://github.com/Zj-BinXia/DiffIR" target="_blank">Code</a>
+          
+
+          
+
+          
+         </div>
+
+
+      </div>
+        </div>
+      
+      <div >
+        
+        <div class="figure">
+          <img style="float:left;margin-bottom:20px;margin-right:30px;vertical-align:middle;" class="hidden-xs hidden-sm hidden-md" src="/assets/publications/2023_egovsr/teaser.png" width="220" height="110" /> 
+        </div>
+        
+      <div class="paper">
+        <p class="title"><b>EgoVSR: Towards High-Quality Egocentric Video Super-Resolution</b></p>
+        <p>Yichen Chi, Junhao Gu, Jiamiao Zhang, Wenming Yang, <b>Yapeng Tian</b></p>
+        <p><i>TCSVT'24: IEEE Transactions on Circuits and Systems for Video Technology. </i></p>
+         
+         <div class="paper-buttons">
+          
+            <a class="button" href="https://arxiv.org/pdf/2305.14708.pdf" target="_blank">Paper</a>
+          
+
+          
+
+          
+
+          
+
+          
+
+          
+
+          
+         </div>
+
+
+      </div>
+        </div>
+      
+      <div >
+        
+        <div class="figure">
+          <img style="float:left;margin-bottom:20px;margin-right:30px;vertical-align:middle;" class="hidden-xs hidden-sm hidden-md" src="/assets/publications/2024_STADNET/teaser.png" width="220" height="110" /> 
+        </div>
+        
+      <div class="paper">
+        <p class="title"><b>STADNet: Spatial-Temporal Attention-Guided Dual-Path Network for cardiac cine MRI super-resolution</b></p>
+        <p>Jun Lyu, Shuo Wang, <b>Yapeng Tian</b>, Jing Zou, Shunjie Dong, Chengyan Wang, Angelica I Aviles-Rivero, Jing Qin</p>
+        <p><i>MIA'24: Medical Image Analysis</i></p>
+         
+         <div class="paper-buttons">
+          
+            <a class="button" href="https://www.sciencedirect.com/science/article/abs/pii/S1361841524000677" target="_blank">Paper</a>
+          
+
+          
+
+          
+
+          
+
           
 
           
@@ -12781,6 +12557,41 @@
       <div >
         
         <div class="figure">
+          <img style="float:left;margin-bottom:20px;margin-right:30px;vertical-align:middle;" class="hidden-xs hidden-sm hidden-md" src="/assets/publications/2023_ssl/teaser.png" width="220" height="110" /> 
+        </div>
+        
+      <div class="paper">
+        <p class="title"><b>Structured Sparsity Learning for Efficient Video Super-Resolution</b></p>
+        <p>Bin Xia, Jingwen He, Yulun Zhang, Yitong Wang, <b>Yapeng Tian</b>, Wenming Yang, Luc Van Gool</p>
+        <p><i>CVPR'23: IEEE/CVF Conference on Computer Vision and Pattern Recognition.</i></p>
+         
+         <div class="paper-buttons">
+          
+            <a class="button" href="https://arxiv.org/abs/2206.07687" target="_blank">Paper</a>
+          
+
+          
+
+          
+
+          
+
+          
+            <a class="button" href="https://github.com/Zj-BinXia/SSL" target="_blank">Code</a>
+          
+
+          
+
+          
+         </div>
+
+
+      </div>
+        </div>
+      
+      <div >
+        
+        <div class="figure">
           <img style="float:left;margin-bottom:20px;margin-right:30px;vertical-align:middle;" class="hidden-xs hidden-sm hidden-md" src="/assets/publications/2023_iclrkd/teaser.png" width="220" height="110" /> 
         </div>
         
@@ -12851,6 +12662,41 @@
       <div >
         
         <div class="figure">
+          <img style="float:left;margin-bottom:20px;margin-right:30px;vertical-align:middle;" class="hidden-xs hidden-sm hidden-md" src="/assets/publications/2023_dan/teaser.png" width="220" height="110" /> 
+        </div>
+        
+      <div class="paper">
+        <p class="title"><b>Stdan: deformable attention network for space-time video super-resolution</b></p>
+        <p>Hai Wang, Xiaoyu Xiang, <b>Yapeng Tian</b>, Wenming Yang, Qingmin Liao</p>
+        <p><i>TNNLS'23: IEEE Transactions on Neural Networks and Learning Systems.</i></p>
+         
+         <div class="paper-buttons">
+          
+            <a class="button" href="https://ieeexplore.ieee.org/abstract/document/10045744" target="_blank">Paper</a>
+          
+
+          
+
+          
+
+          
+
+          
+            <a class="button" href="https://github.com/littlewhitesea/STDAN" target="_blank">Code</a>
+          
+
+          
+
+          
+         </div>
+
+
+      </div>
+        </div>
+      
+      <div >
+        
+        <div class="figure">
           <img style="float:left;margin-bottom:20px;margin-right:30px;vertical-align:middle;" class="hidden-xs hidden-sm hidden-md" src="/assets/publications/2023_spl/teaser.png" width="220" height="110" /> 
         </div>
         
@@ -12862,6 +12708,39 @@
          <div class="paper-buttons">
           
             <a class="button" href="https://ieeexplore.ieee.org/abstract/document/10041757" target="_blank">Paper</a>
+          
+
+          
+
+          
+
+          
+
+          
+
+          
+
+          
+         </div>
+
+
+      </div>
+        </div>
+      
+      <div >
+        
+        <div class="figure">
+          <img style="float:left;margin-bottom:20px;margin-right:30px;vertical-align:middle;" class="hidden-xs hidden-sm hidden-md" src="/assets/publications/2022_std/teaser.png" width="220" height="110" /> 
+        </div>
+        
+      <div class="paper">
+        <p class="title"><b>Learning Spatio-Temporal Downsampling for Effective Video Upscaling</b></p>
+        <p>Xiaoyu Xiang, <b>Yapeng Tian</b>, Vijay Rengarajan, Lucas Young, Bo Zhu, Rakesh Ranjan</p>
+        <p><i>ECCV'22: European Conference on Computer Vision. </i></p>
+         
+         <div class="paper-buttons">
+          
+            <a class="button" href="https://www.ecva.net/papers/eccv_2022/papers_ECCV/papers/136780159.pdf" target="_blank">Paper</a>
           
 
           
@@ -13008,6 +12887,117 @@
 
           
             <a class="button" href="https://github.com/Zj-BinXia/ENLCA" target="_blank">Code</a>
+          
+
+          
+
+          
+         </div>
+
+
+      </div>
+        </div>
+      
+      <div >
+        
+        <div class="figure">
+          <img style="float:left;margin-bottom:20px;margin-right:30px;vertical-align:middle;" class="hidden-xs hidden-sm hidden-md" src="/assets/publications/2021_matting/teaser.png" width="220" height="110" /> 
+        </div>
+        
+      <div class="paper">
+        <p class="title"><b>Video Matting via Consistency-Regularized Graph Neural Networks</b></p>
+        <p>Tiantian Wang, Sifei Liu, <b>Yapeng Tian</b>, Kai Li, and Ming-Hsuan Yang</p>
+        <p><i>ICCV'21: IEEE/CVF International Conference on Computer Vision. </i></p>
+         
+         <div class="paper-buttons">
+          
+            <a class="button" href="https://faculty.ucmerced.edu/mhyang/papers/iccv2021_video_matting.pdf" target="_blank">Paper</a>
+          
+
+          
+
+          
+
+          
+
+          
+            <a class="button" href="https://github.com/TiantianWang/VideoMatting-CRGNN" target="_blank">Code</a>
+          
+
+          
+
+          
+         </div>
+
+
+      </div>
+        </div>
+      
+      <div >
+        
+        <div class="figure">
+          <img style="float:left;margin-bottom:20px;margin-right:30px;vertical-align:middle;" class="hidden-xs hidden-sm hidden-md" src="/assets/publications/2020_zsm/teaser.png" width="220" height="110" /> 
+        </div>
+        
+      <div class="paper">
+        <p class="title"><b>Zooming Slow-Mo: Fast and Accurate One-Stage Space-Time Video Super-Resolution</b></p>
+        <p>Xiaoyu Xiang<sup>‡</sup>, <b>Yapeng Tian<sup>‡</sup></b>, Yulun Zhang, Yun Fu, Jan Allebach, and Chenliang Xu</p>
+        <p><i>CVPR'20: IEEE/CVF Conference on Computer Vision and Pattern Recognition.</i></p>
+         
+         <div class="paper-buttons">
+          
+            <a class="button" href="https://arxiv.org/pdf/2002.11616.pdf" target="_blank">Paper</a>
+          
+
+          
+
+          
+
+          
+            <a class="button" href="https://www.youtube.com/watch?v=8mgD8JxBOus" target="_blank">Video</a>
+          
+
+          
+            <a class="button" href="https://github.com/Mukosame/Zooming-Slow-Mo-CVPR-2020" target="_blank">Code</a>
+          
+
+          
+
+          
+         </div>
+
+
+      </div>
+        </div>
+      
+      <div >
+        
+        <div class="figure">
+          <img style="float:left;margin-bottom:20px;margin-right:30px;vertical-align:middle;" class="hidden-xs hidden-sm hidden-md" src="/assets/publications/2020_tdan/teaser.png" width="220" height="110" /> 
+        </div>
+        
+      <div class="paper">
+        <p class="title"><b>TDAN: Temporally Deformable Alignment Network for Video Super-Resolution</b></p>
+        <p><b>Yapeng Tian</b>, Yulun Zhang, Yun Fu, and Chenliang Xu</p>
+        <p><i>CVPR'20: IEEE/CVF Conference on Computer Vision and Pattern Recognition.</i></p>
+        
+        <p style="color:red">This is the first work that uses deformable alignment to address video restoration.</p>
+       
+         <div class="paper-buttons">
+          
+            <a class="button" href="https://openaccess.thecvf.com/content_CVPR_2020/papers/Tian_TDAN_Temporally-Deformable_Alignment_Network_for_Video_Super-Resolution_CVPR_2020_paper.pdf" target="_blank">Paper</a>
+          
+
+          
+
+          
+
+          
+            <a class="button" href="https://www.youtube.com/watch?v=eZExENE50I0" target="_blank">Video</a>
+          
+
+          
+            <a class="button" href="https://github.com/YapengTian/TDAN-VSR-CVPR-2020" target="_blank">Code</a>
           
 
           
@@ -13325,6 +13315,10 @@
         </div>
       
     </div>
+
+
+
+
 
 
     <!-- <div class="tab-pane active" id="papers-all">
